@@ -173,7 +173,7 @@ any pod it cannot SSH into gets the key attached automatically on the next scan.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MITNC-1.0 (MIT + NO CLAUDE) — see [LICENSE](LICENSE).
 
 ```text
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⠤⠚⠓⠤⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀
